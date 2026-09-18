@@ -3,122 +3,163 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Aprenda Mandarim</title>
-<meta name="description" content="Aprenda mandarim no dia a dia com frases reais, tradução e widgets no celular." />
-<link rel="icon" href="icon.png" />
-<style>
-  :root {
-    --red: #D32F2F;
-    --bg: #F5F5F5;
-    --text: #1a1a1a;
-    --muted: #6b6b6b;
-    --card: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #121212;
-      --text: #f2f2f2;
-      --muted: #a3a3a3;
-      --card: #1c1c1c;
+<title>Aprenda Mandarim: frases do dia com pinyin e tradução | App grátis</title>
+<meta name="description" content="Aprenda mandarim todo dia com uma frase nova, pinyin e tradução em português e inglês. App grátis para Android e iPhone, com widget na tela inicial e modo offline." />
+<meta name="keywords" content="aprender mandarim, curso de mandarim grátis, app de mandarim, frases em mandarim, pinyin, chinês para iniciantes, mandarim para brasileiros, aprender chinês" />
+<meta name="author" content="NeuroCode" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://vihangel.github.io/" />
+<link rel="icon" href="icon.png" type="image/png" />
+<link rel="apple-touch-icon" href="icon.png" />
+<meta name="theme-color" content="#D32F2F" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Aprenda Mandarim" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Aprenda Mandarim: uma frase nova por dia, com pinyin e tradução" />
+<meta property="og:description" content="App grátis para aprender mandarim aos poucos, com frases reais do dia a dia, pinyin, tradução e widget na tela inicial." />
+<meta property="og:url" content="https://vihangel.github.io/" />
+<meta property="og:image" content="https://vihangel.github.io/icon.png" />
+<meta property="og:image:width" content="512" />
+<meta property="og:image:height" content="512" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Aprenda Mandarim: uma frase nova por dia" />
+<meta name="twitter:description" content="App grátis com frases em mandarim, pinyin e tradução. Android e iPhone." />
+<meta name="twitter:image" content="https://vihangel.github.io/icon.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Aprenda Mandarim",
+      "alternateName": "Daily Mandarim",
+      "description": "App grátis para aprender mandarim com uma frase nova por dia, com pinyin e tradução em português e inglês.",
+      "applicationCategory": "EducationApplication",
+      "operatingSystem": "Android, iOS",
+      "inLanguage": ["pt-BR", "en", "zh-CN"],
+      "image": "https://vihangel.github.io/icon.png",
+      "url": "https://vihangel.github.io/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aprendamandarim.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aprendamandarim.app",
+      "author": { "@type": "Organization", "name": "NeuroCode" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O Aprenda Mandarim é grátis?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. O app é gratuito, não exige conta nem cadastro e contém anúncios." }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso saber chinês para usar?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não. Cada frase vem com pinyin para ajudar na pronúncia e com tradução em português e inglês, então é ideal para iniciantes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Com que frequência as frases mudam?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A cada poucas horas uma nova frase aparece para todos os usuários, para você aprender aos poucos ao longo do dia." }
+        },
+        {
+          "@type": "Question",
+          "name": "O app funciona sem internet?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. A última frase carregada fica disponível offline." }
+        },
+        {
+          "@type": "Question",
+          "name": "Existe widget para a tela inicial?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. Há widgets nativos para Android e iPhone que mostram a frase do momento sem abrir o app." }
+        }
+      ]
     }
+  ]
+}
+</script>
+
+<style>
+  :root { --red:#D32F2F; --bg:#F5F5F5; --text:#1a1a1a; --muted:#5f5f5f; --card:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#121212; --text:#f2f2f2; --muted:#b0b0b0; --card:#1c1c1c; }
   }
   * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 48px 20px 80px;
-  }
-  .icon {
-    width: 96px;
-    height: 96px;
-    border-radius: 22px;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-  }
-  h1 {
-    font-size: 28px;
-    font-weight: 800;
-    margin: 20px 0 4px;
-    text-align: center;
-  }
-  .subtitle {
-    color: var(--muted);
-    font-size: 15px;
-    text-align: center;
-    max-width: 420px;
-    margin: 0 0 28px;
-  }
-  .badges {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-bottom: 40px;
-  }
-  .badges a {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--red);
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-    padding: 12px 20px;
-    border-radius: 12px;
-  }
-  .card {
-    background: var(--card);
-    border-radius: 16px;
-    padding: 24px;
-    max-width: 480px;
-    width: 100%;
-    line-height: 1.6;
-    font-size: 15px;
-  }
-  .card ul {
-    padding-left: 20px;
-    margin: 12px 0 0;
-  }
-  footer {
-    margin-top: 40px;
-    font-size: 13px;
-    color: var(--muted);
-    text-align: center;
-  }
-  footer a { color: var(--muted); }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.6; padding:48px 20px 80px;
+    display:flex; flex-direction:column; align-items:center; }
+  main, header, footer { width:100%; max-width:560px; }
+  header { display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .icon { width:96px; height:96px; border-radius:22px; box-shadow:0 6px 20px rgba(0,0,0,.15); }
+  h1 { font-size:28px; font-weight:800; line-height:1.25; margin:20px 0 8px; }
+  h2 { font-size:20px; margin:0 0 12px; }
+  h3 { font-size:16px; margin:20px 0 4px; }
+  .subtitle { color:var(--muted); font-size:16px; max-width:460px; margin:0 0 28px; }
+  .badges { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-bottom:36px; }
+  .badges a { background:var(--red); color:#fff; text-decoration:none; font-weight:600; font-size:14px;
+    padding:12px 20px; border-radius:12px; }
+  section { background:var(--card); border-radius:16px; padding:24px; margin-bottom:20px; font-size:15px; }
+  section p { margin:0 0 12px; }
+  ul { padding-left:20px; margin:8px 0 0; }
+  .phrase { font-size:26px; font-weight:700; margin:4px 0; }
+  .pinyin { color:var(--red); margin:0; }
+  .tr { color:var(--muted); margin:0; }
+  footer { margin-top:20px; font-size:13px; color:var(--muted); text-align:center; }
+  footer a { color:var(--muted); }
 </style>
 </head>
 <body>
-  <img class="icon" src="icon.png" alt="Ícone do app Aprenda Mandarim" />
-  <h1>Aprenda Mandarim</h1>
-  <p class="subtitle">Frases curtas do dia a dia em mandarim, com pinyin e tradução — sem esforço, ao longo do dia.</p>
+  <header>
+    <img class="icon" src="icon.png" width="96" height="96" alt="Ícone do app Aprenda Mandarim" />
+    <h1>Aprenda Mandarim com uma frase nova por dia</h1>
+    <p class="subtitle">App grátis com frases reais em mandarim, pinyin e tradução em português e inglês. Aprenda aos poucos, direto do celular.</p>
+    <div class="badges">
+      <a href="https://play.google.com/store/apps/details?id=com.aprendamandarim.app">Baixar no Google Play</a>
+      <a href="https://apps.apple.com/app/id6761737675">Baixar na App Store</a>
+    </div>
+  </header>
 
-  <div class="badges">
-    <a href="https://play.google.com/store/apps/details?id=com.aprendamandarim.app">Baixar no Google Play</a>
-    <a href="https://apps.apple.com/app/id6761737675">Baixar na App Store</a>
-  </div>
+  <main>
+    <section aria-labelledby="exemplo">
+      <h2 id="exemplo">Exemplo de frase do dia</h2>
+      <p class="phrase" lang="zh-CN">你好，很高兴认识你。</p>
+      <p class="pinyin">Nǐ hǎo, hěn gāoxìng rènshi nǐ.</p>
+      <p class="tr">Olá, muito prazer em conhecer você.</p>
+    </section>
 
-  <div class="card">
-    <strong>Sobre o app</strong>
-    <p>A cada poucas horas, uma nova frase aparece para todos os usuários. Você vê o mandarim, o pinyin e as traduções em português e inglês, de forma rápida e direta.</p>
-    <ul>
-      <li>Frases em mandarim simplificado</li>
-      <li>Pinyin para ajudar na pronúncia</li>
-      <li>Tradução em português e inglês</li>
-      <li>Widgets nativos para iOS e Android</li>
-      <li>Funciona offline com a última frase carregada</li>
-    </ul>
-  </div>
+    <section aria-labelledby="como">
+      <h2 id="como">Como funciona o app de mandarim</h2>
+      <p>A cada poucas horas uma nova frase aparece para todos os usuários. Você vê os caracteres em mandarim simplificado, o pinyin para treinar a pronúncia e a tradução. Sem conta, sem cadastro, sem distrações.</p>
+      <ul>
+        <li>Frases úteis para viagem, restaurante, transporte e situações reais</li>
+        <li>Pinyin em todas as frases</li>
+        <li>Tradução em português e inglês</li>
+        <li>Widget para a tela inicial do Android e do iPhone</li>
+        <li>Funciona offline com a última frase carregada</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="faq">
+      <h2 id="faq">Perguntas frequentes</h2>
+      <h3>O Aprenda Mandarim é grátis?</h3>
+      <p>Sim. O app é gratuito, não exige conta nem cadastro e contém anúncios.</p>
+      <h3>Preciso saber chinês para usar?</h3>
+      <p>Não. Cada frase vem com pinyin e tradução, então é ideal para iniciantes.</p>
+      <h3>Com que frequência as frases mudam?</h3>
+      <p>A cada poucas horas uma nova frase aparece para todos os usuários.</p>
+      <h3>O app funciona sem internet?</h3>
+      <p>Sim. A última frase carregada fica disponível offline.</p>
+      <h3>Existe widget para a tela inicial?</h3>
+      <p>Sim. Há widgets nativos para Android e iPhone que mostram a frase do momento sem abrir o app.</p>
+    </section>
+  </main>
 
   <footer>
     <a href="https://docs.google.com/document/d/1Oaj5l7aopdRhBrl0SX1Y1CTAFORHL03YHQHLyVwp">Política de privacidade</a>
     &nbsp;·&nbsp;
     <a href="mailto:neurocodeltda@gmail.com">Contato</a>
+    <p>© 2026 NeuroCode</p>
   </footer>
 </body>
 </html>
