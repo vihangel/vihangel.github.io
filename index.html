@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aprenda Mandarim</title>
+<meta name="description" content="Aprenda mandarim no dia a dia com frases reais, tradução e widgets no celular." />
+<link rel="icon" href="icon.png" />
+<style>
+  :root {
+    --red: #D32F2F;
+    --bg: #F5F5F5;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --text: #f2f2f2;
+      --muted: #a3a3a3;
+      --card: #1c1c1c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px 80px;
+  }
+  .icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 20px 0 4px;
+    text-align: center;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    text-align: center;
+    max-width: 420px;
+    margin: 0 0 28px;
+  }
+  .badges {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+  .badges a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--red);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 20px;
+    border-radius: 12px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 480px;
+    width: 100%;
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  .card ul {
+    padding-left: 20px;
+    margin: 12px 0 0;
+  }
+  footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <img class="icon" src="icon.png" alt="Ícone do app Aprenda Mandarim" />
+  <h1>Aprenda Mandarim</h1>
+  <p class="subtitle">Frases curtas do dia a dia em mandarim, com pinyin e tradução — sem esforço, ao longo do dia.</p>
+
+  <div class="badges">
+    <a href="https://play.google.com/store/apps/details?id=com.aprendamandarim.app">Baixar no Google Play</a>
+    <a href="https://apps.apple.com/app/id6761737675">Baixar na App Store</a>
+  </div>
+
+  <div class="card">
+    <strong>Sobre o app</strong>
+    <p>A cada poucas horas, uma nova frase aparece para todos os usuários. Você vê o mandarim, o pinyin e as traduções em português e inglês, de forma rápida e direta.</p>
+    <ul>
+      <li>Frases em mandarim simplificado</li>
+      <li>Pinyin para ajudar na pronúncia</li>
+      <li>Tradução em português e inglês</li>
+      <li>Widgets nativos para iOS e Android</li>
+      <li>Funciona offline com a última frase carregada</li>
+    </ul>
+  </div>
+
+  <footer>
+    <a href="https://docs.google.com/document/d/1Oaj5l7aopdRhBrl0SX1Y1CTAFORHL03YHQHLyVwp">Política de privacidade</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:neurocodeltda@gmail.com">Contato</a>
+  </footer>
+</body>
+</html>
